@@ -1,0 +1,151 @@
+model,episode,success,diagnostic,steps
+bc_1k,1,True,success,25
+bc_1k,2,True,success,145
+bc_1k,3,False,fail — cube dropped after lift,600
+bc_1k,4,True,success,91
+bc_1k,5,True,success,104
+bc_1k,6,False,fail — cube dropped after lift,600
+bc_1k,7,True,success,196
+bc_1k,8,True,success,36
+bc_1k,9,True,success,28
+bc_1k,10,True,success,90
+bc_1k,11,True,success,65
+bc_1k,12,True,success,51
+bc_1k,13,True,success,114
+bc_1k,14,True,success,54
+bc_1k,15,True,success,57
+bc_1k,16,False,fail — cube not lifted,600
+bc_1k,17,True,success,492
+bc_1k,18,True,success,57
+bc_1k,19,True,success,26
+bc_1k,20,True,success,73
+bc_1k,21,True,success,22
+bc_1k,22,True,success,55
+bc_1k,23,True,success,79
+bc_1k,24,True,success,481
+bc_1k,25,True,success,129
+bc_1k,26,False,fail — cube dropped after lift,600
+bc_1k,27,False,fail — cube dropped after lift,600
+bc_1k,28,False,fail — cube dropped after lift,600
+bc_1k,29,True,success,173
+bc_1k,30,False,fail — cube not lifted,600
+bc_1k,31,True,success,133
+bc_1k,32,True,success,70
+bc_1k,33,True,success,29
+bc_1k,34,True,success,515
+bc_1k,35,True,success,98
+bc_1k,36,True,success,254
+bc_1k,37,False,fail — cube dropped after lift,600
+bc_1k,38,False,fail — cube dropped after lift,600
+bc_1k,39,False,fail — cube dropped after lift,600
+bc_1k,40,True,success,55
+bc_1k,41,False,fail — cube dropped after lift,600
+bc_1k,42,True,success,84
+bc_1k,43,True,success,26
+bc_1k,44,True,success,308
+bc_1k,45,True,success,367
+bc_1k,46,False,fail — cube dropped after lift,600
+bc_1k,47,True,success,109
+bc_1k,48,True,success,28
+bc_1k,49,True,success,93
+bc_1k,50,False,fail — cube dropped after lift,600
+bc_10k,1,True,success,76
+bc_10k,2,True,success,103
+bc_10k,3,True,success,204
+bc_10k,4,True,success,94
+bc_10k,5,True,success,22
+bc_10k,6,True,success,330
+bc_10k,7,True,success,70
+bc_10k,8,True,success,92
+bc_10k,9,True,success,51
+bc_10k,10,True,success,58
+bc_10k,11,True,success,37
+bc_10k,12,True,success,60
+bc_10k,13,True,success,124
+bc_10k,14,True,success,60
+bc_10k,15,True,success,72
+bc_10k,16,True,success,118
+bc_10k,17,True,success,184
+bc_10k,18,True,success,28
+bc_10k,19,True,success,41
+bc_10k,20,True,success,58
+bc_10k,21,True,success,21
+bc_10k,22,False,fail — target not reached,600
+bc_10k,23,True,success,238
+bc_10k,24,True,success,204
+bc_10k,25,True,success,260
+bc_10k,26,False,fail — cube dropped after lift,600
+bc_10k,27,True,success,29
+bc_10k,28,False,fail — cube dropped after lift,600
+bc_10k,29,True,success,96
+bc_10k,30,True,success,27
+bc_10k,31,True,success,29
+bc_10k,32,True,success,25
+bc_10k,33,True,success,28
+bc_10k,34,False,fail — cube dropped after lift,600
+bc_10k,35,True,success,126
+bc_10k,36,True,success,154
+bc_10k,37,True,success,295
+bc_10k,38,True,success,157
+bc_10k,39,False,fail — cube dropped after lift,600
+bc_10k,40,True,success,25
+bc_10k,41,True,success,60
+bc_10k,42,True,success,100
+bc_10k,43,True,success,26
+bc_10k,44,True,success,422
+bc_10k,45,True,success,32
+bc_10k,46,True,success,92
+bc_10k,47,False,fail — cube dropped after lift,600
+bc_10k,48,True,success,29
+bc_10k,49,True,success,39
+bc_10k,50,True,success,301
+rl_expert,1,True,success,26
+rl_expert,2,True,success,76
+rl_expert,3,True,success,27
+rl_expert,4,True,success,103
+rl_expert,5,True,success,21
+rl_expert,6,True,success,253
+rl_expert,7,True,success,77
+rl_expert,8,False,fail — cube not lifted,600
+rl_expert,9,True,success,28
+rl_expert,10,True,success,24
+rl_expert,11,True,success,26
+rl_expert,12,True,success,27
+rl_expert,13,True,success,26
+rl_expert,14,True,success,25
+rl_expert,15,True,success,23
+rl_expert,16,True,success,132
+rl_expert,17,True,success,58
+rl_expert,18,True,success,28
+rl_expert,19,True,success,29
+rl_expert,20,True,success,32
+rl_expert,21,True,success,21
+rl_expert,22,True,success,27
+rl_expert,23,True,success,24
+rl_expert,24,True,success,130
+rl_expert,25,True,success,83
+rl_expert,26,True,success,23
+rl_expert,27,True,success,28
+rl_expert,28,True,success,24
+rl_expert,29,True,success,112
+rl_expert,30,True,success,27
+rl_expert,31,True,success,28
+rl_expert,32,True,success,20
+rl_expert,33,True,success,27
+rl_expert,34,True,success,23
+rl_expert,35,True,success,63
+rl_expert,36,True,success,77
+rl_expert,37,True,success,23
+rl_expert,38,True,success,18
+rl_expert,39,True,success,23
+rl_expert,40,True,success,25
+rl_expert,41,True,success,30
+rl_expert,42,True,success,91
+rl_expert,43,True,success,26
+rl_expert,44,True,success,131
+rl_expert,45,True,success,31
+rl_expert,46,True,success,89
+rl_expert,47,True,success,57
+rl_expert,48,True,success,27
+rl_expert,49,True,success,39
+rl_expert,50,True,success,20

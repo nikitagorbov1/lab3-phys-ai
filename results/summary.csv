@@ -1,0 +1,4 @@
+model,episodes,successes,success_rate,mean_steps,mean_success_steps
+bc_10k,50,44,88.0,165.94,106.75
+bc_1k,50,37,74.0,252.24,130.05
+rl_expert,50,49,98.0,60.16,49.14
